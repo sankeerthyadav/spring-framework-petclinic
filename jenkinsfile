@@ -25,10 +25,10 @@ pipeline {
     }
     post{
        success{
-            mail bcc: '', body: 'This is to inform you that the build is successful', cc: 'divyeshnune122@gmail.com', from: '', replyTo: '', subject: 'Build success', to: 'sumukhu6@gmail.com'
+            mail bcc: '', body: 'This is to inform you that the build is successful', cc: 'divyeshnune122@gmail.com', from: '', replyTo: '', subject: 'Build success', to: 'sankeerthyadav07@gmail.com'
         }
        failure{
-            mail bcc: '', body: 'This is to inform you that the build failed', cc: 'divyeshnune122@gmail.com', from: '', replyTo: '', subject: 'Build failure', to: 'sumukhu6@gmail.com'
+            mail bcc: '', body: 'This is to inform you that the build failed', cc: 'divyeshnune122@gmail.com', from: '', replyTo: '', subject: 'Build failure', to: 'sankeerthyadav07@gmail.com'
         }
     }
 }
